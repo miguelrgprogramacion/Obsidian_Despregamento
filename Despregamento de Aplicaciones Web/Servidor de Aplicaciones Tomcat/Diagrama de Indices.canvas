@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"f505ca8051cf19e2","type":"file","file":"Practica UD3 - Apache Tomcat.md","x":-40,"y":600,"width":400,"height":400},
+		{"id":"95a59ebd1db1c246","type":"file","file":"4. Integración con un IDE.md","x":-40,"y":1200,"width":400,"height":400},
+		{"id":"31cd9073cb6f4684","type":"file","file":"2. Tomcat en Linux.md","x":520,"y":240,"width":400,"height":213},
+		{"id":"df9fea6f7b502180","x":520,"y":-339,"width":400,"height":400,"type":"file","file":"2.1 Instalación.md"},
+		{"id":"30c31044070d595d","x":1120,"y":147,"width":400,"height":400,"type":"file","file":"2.2 Despliegue de aplicación.md"},
+		{"id":"f360f5e4b29dc9e9","type":"file","file":"1. Tomcat en Windows con XAMPP.md","x":-600,"y":120,"width":400,"height":281},
+		{"id":"f947d1c47817ec20","x":-600,"y":-600,"width":400,"height":400,"type":"file","file":"1.3 Ejemplos.md"},
+		{"id":"7fe9d94428dc518d","x":-160,"y":-539,"width":400,"height":400,"type":"file","file":"1.4 Despliegue de Aplicación.md"},
+		{"id":"f38c989932ac71c4","x":-1080,"y":-539,"width":400,"height":400,"type":"file","file":"1.2 Gestión y Administración.md"},
+		{"id":"ab7765a7b115021b","x":-1280,"y":1,"width":400,"height":400,"type":"file","file":"1.1 Arranque y configuración inicial.md"},
+		{"id":"0facbd666f71c90b","x":40,"y":1,"width":400,"height":400,"type":"file","file":"1.5 Puerto de escucha.md"},
+		{"id":"e386170431000f8a","type":"file","file":"3. Securización.md","x":-760,"y":600,"width":400,"height":400},
+		{"id":"ab22942488e84cdb","x":680,"y":600,"width":400,"height":400,"type":"file","file":"5. Cuestiones.md"}
+	],
+	"edges":[
+		{"id":"a1efdb2fbc0cdd6a","fromNode":"f505ca8051cf19e2","fromSide":"bottom","toNode":"95a59ebd1db1c246","toSide":"top"},
+		{"id":"b914b8253725e2d5","fromNode":"f505ca8051cf19e2","fromSide":"right","toNode":"ab22942488e84cdb","toSide":"left"},
+		{"id":"8d71de1aa6adcdab","fromNode":"f505ca8051cf19e2","fromSide":"top","toNode":"f360f5e4b29dc9e9","toSide":"bottom"},
+		{"id":"8763af8c2d1fca25","fromNode":"f505ca8051cf19e2","fromSide":"top","toNode":"31cd9073cb6f4684","toSide":"bottom"},
+		{"id":"a70a0c99a805072b","fromNode":"f360f5e4b29dc9e9","fromSide":"right","toNode":"0facbd666f71c90b","toSide":"left"},
+		{"id":"b3f4cdf7dbe1cd09","fromNode":"f360f5e4b29dc9e9","fromSide":"top","toNode":"7fe9d94428dc518d","toSide":"bottom"},
+		{"id":"70c7313d11eef01b","fromNode":"f360f5e4b29dc9e9","fromSide":"top","toNode":"f947d1c47817ec20","toSide":"bottom"},
+		{"id":"7a25195a98919a22","fromNode":"f360f5e4b29dc9e9","fromSide":"top","toNode":"f38c989932ac71c4","toSide":"bottom"},
+		{"id":"0568d87476cd6714","fromNode":"f360f5e4b29dc9e9","fromSide":"left","toNode":"ab7765a7b115021b","toSide":"right"},
+		{"id":"973806308f1ceccd","fromNode":"31cd9073cb6f4684","fromSide":"top","toNode":"df9fea6f7b502180","toSide":"bottom"},
+		{"id":"126c20107c29930c","fromNode":"31cd9073cb6f4684","fromSide":"right","toNode":"30c31044070d595d","toSide":"left"},
+		{"id":"7a165daf23a2538a","fromNode":"f505ca8051cf19e2","fromSide":"left","toNode":"e386170431000f8a","toSide":"right"}
+	]
+}
